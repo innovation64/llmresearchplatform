@@ -187,7 +187,7 @@ export default function StarTrail() {
                 <div className="flex-1 p-6">
                   <h3 className="text-xl font-semibold text-emerald-200 mb-3">World Grounding: Text-Only vs. Embodied Understanding</h3>
                   <p className="text-gray-400 mb-4">
-                    LLMs trained on text alone develop &ldquo;knowledge&rdquo; without grounding &mdash; they can describe pain but never feel it. True intelligence requires <em className="text-emerald-300">grounded understanding</em>: connecting language to physical reality, sensory experience, and causal models of the world.
+                    LLMs trained on text alone develop &ldquo;knowledge&rdquo; without grounding &mdash; they can describe heat but never feel it. True intelligence requires <em className="text-emerald-300">grounded understanding</em>: connecting language to physical reality, sensory experience, and causal models of the world.
                   </p>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div className="bg-blue-500/5 rounded-lg p-3 border border-blue-500/10">
@@ -196,7 +196,7 @@ export default function StarTrail() {
                     </div>
                     <div className="bg-green-500/5 rounded-lg p-3 border border-green-500/10">
                       <div className="text-green-400 text-xs font-mono mb-1">SG Path</div>
-                      <p className="text-gray-500 text-xs">Domain-specific grounding (like Pain LLM) as stepping stones. Build world models from specialized embodied experience before generalizing.</p>
+                      <p className="text-gray-500 text-xs">Domain-specific grounding (like medical imaging) as stepping stones. Build world models from specialized embodied experience before generalizing.</p>
                     </div>
                   </div>
                   <div className="flex flex-wrap gap-2">
@@ -357,7 +357,7 @@ export default function StarTrail() {
                   </div>
                   <h3 className="text-lg font-semibold text-green-200 mb-2">Grounded World Models</h3>
                   <p className="text-gray-400 text-sm">
-                    Connect cognitive memory to physical reality through domain-specific grounding. AI that understands pain, not just describes it. Build causal world models from embodied, specialized experience before attempting general world understanding.
+                    Connect cognitive memory to physical reality through domain-specific grounding. AI that understands the world, not just describes it. Build causal world models from embodied, specialized experience before attempting general world understanding.
                   </p>
                 </div>
               </div>
@@ -435,14 +435,14 @@ export default function StarTrail() {
                 <h3 className="text-purple-200 font-medium">BMAM &amp; Shenshu</h3>
               </div>
               <p className="text-gray-400 text-sm mb-2">
-                Addresses <strong className="text-purple-300">Choice Point 01</strong> (Memory) and <strong className="text-purple-300">Milestone 01</strong>. First implementation of cognitive memory architectures for LLM agents.
+                Addresses <strong className="text-purple-300">Choice Point 01</strong> (Memory) and <strong className="text-purple-300">Milestone 01</strong>. A brain-inspired memory architecture for LLM agents.
               </p>
               <div className="text-green-400/60 text-xs font-mono">Shifting divergence toward SG on memory</div>
             </div>
             <div className="bg-[#111140]/60 rounded-xl p-6 border border-emerald-500/10">
               <div className="flex items-center gap-2 mb-3">
                 <FiStar className="text-emerald-400" size={18} />
-                <h3 className="text-emerald-200 font-medium">Pain LLM</h3>
+                <h3 className="text-emerald-200 font-medium">MM-NeuroOnco</h3>
               </div>
               <p className="text-gray-400 text-sm mb-2">
                 Addresses <strong className="text-emerald-300">Choice Point 02</strong> (Grounding) and <strong className="text-emerald-300">Milestone 02</strong>. Domain-specific AI as a stepping stone to grounded world understanding.

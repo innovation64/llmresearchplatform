@@ -424,7 +424,7 @@ export default function Shenshu() {
                   </div>
                   <h3 className="text-lg font-semibold mb-2">Soul Translator &mdash; Domain Grounding</h3>
                   <p className="text-gray-600 text-sm">
-                    Ground the cognitive engine in real-world domains. Pain LLM (20+ H100 GPUs) applies brain-inspired architecture to medical pain analysis under the China Brain Project. CondAmbigQA (EMNLP 2025) validates reasoning under ambiguity.
+                    Ground the cognitive engine in real-world domains. AURA (EMNLP 2026) puts agents in concrete situations and asks what a person needs but has not said. CondAmbigQA (EMNLP 2025) studies reasoning under ambiguity.
                   </p>
                 </div>
               </div>

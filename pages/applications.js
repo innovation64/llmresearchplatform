@@ -22,24 +22,24 @@ export default function Applications() {
         <div className="container">
           <div className="max-w-3xl mx-auto">
             <p className="text-lg text-gray-700 mb-12">
-              Our research in large language models has implications for various real-world applications where intelligent agents, brain-inspired memory, and knowledge retrieval can create significant value. These applications span across multiple domains including pain analysis, healthcare, research, education, software development, business intelligence, and personal assistance.
+              Our research in large language models has implications for various real-world applications where intelligent agents, brain-inspired memory, and knowledge retrieval can create significant value. These applications span across multiple domains including healthcare, research, education, software development, business intelligence, and personal assistance.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-              {/* Pain Analysis - NEW */}
+              {/* Medical imaging */}
               <div className="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-lg p-6 border border-emerald-200">
                 <div className="text-emerald-600 mb-4">
                   <FiActivity size={32} />
                 </div>
-                <h2 className="text-xl font-semibold mb-3">Pain Analysis &amp; Assessment</h2>
+                <h2 className="text-xl font-semibold mb-3">Brain Tumor MRI Interpretation</h2>
                 <p className="text-gray-600 mb-4">
-                  Domain-specific LLMs (Pain LLM) trained on 20+ H100 GPUs for automated pain analysis and assessment. Includes pain mouse behavioral benchmarks developed under the China Brain Project at GDIIST.
+                  Multimodal models that read brain MRI and explain what they see. MM-NeuroOnco (AACL-IJCNLP 2026) provides the benchmark and instruction data.
                 </p>
                 <h3 className="font-medium mb-2">Key Benefits:</h3>
                 <ul className="list-disc pl-5 space-y-1 text-gray-600">
-                  <li>Automated pain behavior assessment</li>
-                  <li>Standardized pain evaluation benchmarks</li>
-                  <li>Multi-modal pain signal analysis</li>
+                  <li>Diagnosis with stated visual evidence</li>
+                  <li>One benchmark across 8 tumor types</li>
+                  <li>Reasoning across several MRI sequences</li>
                 </ul>
               </div>
 

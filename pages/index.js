@@ -15,14 +15,14 @@ export default function Home() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <div className="inline-block px-4 py-1.5 bg-white/15 backdrop-blur-sm rounded-full text-sm font-medium mb-6 border border-white/20">
-              PhD Student @ PolyU, Hong Kong | EMNLP &times;2 | ACL Findings | KDD
+              PhD Student @ PolyU, Hong Kong | EMNLP &times;2 | AACL | ACL Findings | KDD
             </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
               Advancing LLM Research<br />
               <span className="text-blue-200">for Real-World Impact</span>
             </h1>
             <p className="text-xl md:text-2xl mb-10 opacity-90 leading-relaxed">
-              Exploring brain-inspired memory, multi-agent systems, retrieval-augmented generation, reasoning, and recursive self-improvement in large language models
+              Memory for LLM agents, temporal intelligence, reasoning under ambiguity, and systems that improve themselves from their own experience
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link href="/research" className="btn bg-white text-blue-700 hover:bg-blue-50 font-semibold px-6 py-3">
@@ -62,12 +62,12 @@ export default function Home() {
         <div className="container mx-auto px-4 py-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div>
-              <div className="text-3xl font-bold text-primary">5</div>
+              <div className="text-3xl font-bold text-primary">6</div>
               <div className="text-gray-500 text-sm mt-1">Publications</div>
             </div>
             <div>
               <div className="text-3xl font-bold text-primary">3</div>
-              <div className="text-gray-500 text-sm mt-1">Under Review / In Prep</div>
+              <div className="text-gray-500 text-sm mt-1">First or Co-first Author</div>
             </div>
             <div>
               <div className="text-3xl font-bold text-primary">4+</div>
@@ -136,7 +136,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-semibold mb-3">Multi-Agent Systems</h3>
               <p className="text-gray-600 mb-4">
-                Developing frameworks for multiple AI agents to collaborate through specialization and coordination. Research on XAgent evaluation and inter-agent communication protocols.
+                Developing frameworks for multiple AI agents to collaborate through specialization and coordination. AURA (EMNLP 2026) decides how much an agent should probe before it answers. Earlier: XAgent with Tsinghua NLP Lab in 2023.
               </p>
               <div className="flex flex-wrap gap-2 mt-2">
                 <span className="tag">XAgent</span>
@@ -154,7 +154,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-semibold mb-3">Retrieval-Augmented Generation</h3>
               <p className="text-gray-600 mb-4">
-                Enhancing LLMs by retrieving and utilizing external knowledge. Work on the ReproAgent project improves retrieval precision, context integration, and query formulation.
+                Enhancing LLMs by retrieving and utilizing external knowledge. Work on the ReproAgent project (2023) looked at retrieval precision, context integration, and query formulation.
               </p>
               <div className="flex flex-wrap gap-2 mt-2">
                 <span className="tag">ReproAgent</span>
@@ -172,7 +172,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-semibold mb-3">Reasoning in LLMs</h3>
               <p className="text-gray-600 mb-4">
-                CondAmbigQA benchmark (EMNLP 2025) demonstrates that condition reasoning improves LLM accuracy by up to 18.9%, reframing apparent hallucinations as query ambiguity.
+                CondAmbigQA benchmark (EMNLP 2025) demonstrates that condition reasoning improves LLM accuracy by 11.75%, with a further 7.15% when the conditions are given explicitly, reframing apparent hallucinations as query ambiguity.
               </p>
               <div className="flex flex-wrap gap-2 mt-2">
                 <span className="tag">CondAmbigQA</span>
@@ -188,14 +188,14 @@ export default function Home() {
               <div className="text-emerald-600 mb-4">
                 <FiActivity size={32} />
               </div>
-              <h3 className="text-xl font-semibold mb-3">Domain-Specific LLMs</h3>
+              <h3 className="text-xl font-semibold mb-3">Medical Multimodal Models</h3>
               <p className="text-gray-600 mb-4">
-                Building Pain LLM for pain analysis and assessment with multi-node distributed training on 20+ NVIDIA H100 GPUs. Developing pain mouse behavioral benchmarks under the China Brain Project.
+                MM-NeuroOnco (AACL-IJCNLP 2026) is a multimodal benchmark and instruction dataset for MRI-based brain tumor diagnosis, built from 20 public imaging datasets.
               </p>
               <div className="flex flex-wrap gap-2 mt-2">
-                <span className="tag bg-emerald-100 text-emerald-800">Pain LLM</span>
-                <span className="tag">H100 Training</span>
-                <span className="tag">China Brain Project</span>
+                <span className="tag bg-emerald-100 text-emerald-800">MM-NeuroOnco</span>
+                <span className="tag">Multimodal</span>
+                <span className="tag">AACL 2026</span>
               </div>
               </div>
             </div>
@@ -325,7 +325,7 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="mb-4">Selected Publications</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Peer-reviewed publications at ACL, EMNLP, and KDD, with further work under review at AAAI and in preparation for ICLR.
+              Peer-reviewed work at EMNLP, ACL, AACL-IJCNLP and KDD, plus what I am writing and building in the open.
             </p>
           </div>
 
@@ -334,24 +334,19 @@ export default function Home() {
                 <div className="text-xs font-semibold text-green-700 uppercase tracking-wide mb-3">Accepted / Published</div>
                 <ul className="space-y-1.5 text-sm text-gray-700">
                   <li><strong>2&times;</strong> EMNLP (Main)</li>
+                  <li><strong>1&times;</strong> AACL-IJCNLP (Main)</li>
                   <li><strong>1&times;</strong> ACL (Findings)</li>
                   <li><strong>1&times;</strong> KDD</li>
                   <li><strong>1&times;</strong> Journal (JTCMS)</li>
                 </ul>
               </div>
               <div className="p-5 rounded-lg border border-amber-200 bg-amber-50">
-                <div className="text-xs font-semibold text-amber-700 uppercase tracking-wide mb-3">Under Review</div>
-                <ul className="space-y-1.5 text-sm text-gray-700">
-                  <li><strong>2&times;</strong> AAAI submissions</li>
-                  <li className="text-gray-500 text-xs pt-1">On LLM memory and agent self-evolution &mdash; titles withheld until decisions are out</li>
-                </ul>
+                <div className="text-sm font-semibold text-amber-800 mb-3">Writing</div>
+                <p className="text-sm text-gray-700"><a href="https://innovation64.github.io/temporal-intelligence/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Temporal Intelligence (时间智能)</a>: a long essay arguing that memory, reasoning and action are one problem, how a system organises and controls its own experience over time. In Chinese and English.</p>
               </div>
               <div className="p-5 rounded-lg border border-blue-200 bg-blue-50">
-                <div className="text-xs font-semibold text-blue-700 uppercase tracking-wide mb-3">In Preparation</div>
-                <ul className="space-y-1.5 text-sm text-gray-700">
-                  <li><strong>1&times;</strong> ICLR submission</li>
-                  <li className="text-gray-500 text-xs pt-1">Currently in preparation</li>
-                </ul>
+                <div className="text-sm font-semibold text-blue-800 mb-3">Community</div>
+                <p className="text-sm text-gray-700"><a href="https://apocalypse-agi-dao.github.io" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Fireseed (火种计划)</a>: an open community documenting how to rebuild today&apos;s AI from hardware people already own.</p>
               </div>
             </div>
 
@@ -364,6 +359,17 @@ export default function Home() {
               <h3 className="text-lg font-semibold mb-2">AURA: Intent-Directed Probing for Implicit-Need Surfacing in Situated LLM Agents</h3>
               <p className="text-gray-600 text-sm">
                 <strong>Y. Li</strong>, J. Liu, J. Cai, and M. Xu. arXiv:2606.05557
+              </p>
+            </div>
+
+            <div className="p-6 border-l-4 border-l-emerald-600 bg-gray-50 rounded-r-lg">
+              <div className="flex items-center gap-2 mb-2">
+                <span className="tag bg-emerald-100 text-emerald-800">AACL-IJCNLP 2026</span>
+                <span className="text-xs text-gray-500">Main Conference</span>
+              </div>
+              <h3 className="text-lg font-semibold mb-2">MM-NeuroOnco: A Multimodal Benchmark and Instruction Dataset for MRI-Based Brain Tumor Diagnosis</h3>
+              <p className="text-gray-600 text-sm">
+                F. Guo, J. Liu, <strong>Y. Li</strong>, Q. Shi, and M. Xu. arXiv:2602.22955
               </p>
             </div>
 

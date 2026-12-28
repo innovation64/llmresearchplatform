@@ -26,7 +26,7 @@ export default function Research() {
         <div className="container">
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-700 mb-12">
-              My research focuses on advancing large language model capabilities through seven interconnected areas: brain-inspired memory architectures, multi-agent systems, retrieval-augmented generation, reasoning mechanisms, domain-specific LLMs, code generation, and &mdash; as the current doctoral direction at PolyU &mdash; recursive self-improvement. The goal is to develop AI systems that collaborate effectively, retain long-term memory, reason through complex problems, and ultimately turn their own experience into lasting capability.
+              My research focuses on advancing large language model capabilities through seven interconnected areas: brain-inspired memory architectures, multi-agent systems, retrieval-augmented generation, reasoning mechanisms, medical multimodal models, code generation, and &mdash; as the current doctoral direction at PolyU &mdash; recursive self-improvement. The goal is to develop AI systems that collaborate effectively, retain long-term memory, reason through complex problems, and ultimately turn their own experience into lasting capability.
             </p>
 
             <div className="space-y-16">
@@ -117,9 +117,10 @@ export default function Research() {
                     </p>
                     <div className="space-y-4 mb-6">
                       <div>
-                        <h3 className="font-medium text-lg mb-2">Current Projects</h3>
+                        <h3 className="font-medium text-lg mb-2">Projects</h3>
                         <ul className="list-disc pl-5 space-y-2">
-                          <li><strong>XAgent</strong> evaluation framework development (Tsinghua NLP Lab)</li>
+                          <li><strong>AURA</strong> &mdash; intent-directed probing for situated agents (EMNLP 2026 Main, <a href="https://arxiv.org/abs/2606.05557" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">arXiv:2606.05557</a>)</li>
+                          <li><strong>XAgent</strong> evaluation framework (Tsinghua NLP Lab, 2023)</li>
                           <li>Inter-agent communication protocols</li>
                           <li>Specialized agent roles and coordination mechanisms</li>
                         </ul>
@@ -148,13 +149,13 @@ export default function Research() {
                   <div>
                     <h2 className="text-2xl font-semibold mb-4">Retrieval-Augmented Generation (RAG)</h2>
                     <p className="text-gray-700 mb-6">
-                      My work on RAG focuses on enhancing LLMs by retrieving and effectively utilizing external knowledge. The ReproAgent project aims to improve retrieval precision, context integration, and query formulation techniques for more reproducible and robust AI agent research.
+                      My work on RAG focuses on enhancing LLMs by retrieving and effectively utilizing external knowledge. The ReproAgent project (2023) aimed to improve retrieval precision, context integration, and query formulation techniques for more reproducible and robust AI agent research.
                     </p>
                     <div className="space-y-4 mb-6">
                       <div>
-                        <h3 className="font-medium text-lg mb-2">Current Projects</h3>
+                        <h3 className="font-medium text-lg mb-2">Projects</h3>
                         <ul className="list-disc pl-5 space-y-2">
-                          <li><strong>ReproAgent</strong>: Reproducible agents through enhanced RAG (Tsinghua NLP Lab)</li>
+                          <li><strong>ReproAgent</strong>: Reproducible agents through enhanced RAG (Tsinghua NLP Lab, 2023)</li>
                           <li>Context integration techniques for complex queries</li>
                           <li>Domain-specific retrieval optimization for medical and scientific domains</li>
                         </ul>
@@ -186,14 +187,14 @@ export default function Research() {
                       <span className="tag bg-blue-100 text-blue-800">EMNLP 2025</span>
                     </div>
                     <p className="text-gray-700 mb-6">
-                      This research investigates methods to enhance reasoning capabilities in LLMs, particularly for handling ambiguous questions. The CondAmbigQA benchmark (published at EMNLP 2025 Main Conference) demonstrates that condition reasoning improves LLM answer accuracy by up to 18.9%, reframing apparent hallucinations as query ambiguity.
+                      This research investigates methods to enhance reasoning capabilities in LLMs, particularly for handling ambiguous questions. The CondAmbigQA benchmark (published at EMNLP 2025 Main Conference) demonstrates that condition reasoning improves LLM answer accuracy by 11.75%, with a further 7.15% when the conditions are given explicitly, reframing apparent hallucinations as query ambiguity.
                     </p>
                     <div className="space-y-4 mb-6">
                       <div>
                         <h3 className="font-medium text-lg mb-2">Key Contributions</h3>
                         <ul className="list-disc pl-5 space-y-2">
                           <li><strong>CondAmbigQA</strong>: 2,000-query benchmark with condition-aware evaluation metrics</li>
-                          <li>Demonstrated 18.9% accuracy improvement via condition reasoning</li>
+                          <li>Answer accuracy up 11.75% with condition reasoning, a further 7.15% with explicit conditions</li>
                           <li>Contextual disambiguation techniques</li>
                         </ul>
                       </div>
@@ -220,57 +221,23 @@ export default function Research() {
                   </div>
                   <div>
                     <div className="flex items-center gap-3 mb-4">
-                      <h2 className="text-2xl font-semibold">Domain-Specific LLMs</h2>
-                      <span className="tag bg-emerald-100 text-emerald-800">Current</span>
+                      <h2 className="text-2xl font-semibold">Medical Multimodal Models</h2>
+                      <span className="tag bg-emerald-100 text-emerald-800">AACL 2026</span>
                     </div>
                     <p className="text-gray-700 mb-6">
-                      Building specialized large language models for pain analysis and assessment (Pain LLM) at GDIIST. This research involves multi-node distributed training on 20+ NVIDIA H100 GPUs, developing pain mouse behavioral benchmarks, and contributing to the China Brain Project.
+                      Clinical models have to look at images and say why. MM-NeuroOnco is a multimodal benchmark and instruction dataset for MRI-based brain tumor diagnosis. It brings together 20 public imaging datasets covering 8 tumor types plus healthy controls, with questions from closed-ended diagnosis to open-ended visual question answering.
                     </p>
-
-                    {/* Training Infrastructure */}
-                    <div className="bg-white rounded-lg p-6 mb-6 border">
-                      <h3 className="font-medium text-lg mb-3 text-gray-800">Training Infrastructure</h3>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                        <div className="bg-emerald-50 rounded p-3">
-                          <div className="text-emerald-700 font-bold text-xl">20+</div>
-                          <div className="text-xs text-gray-500">H100 GPUs</div>
-                        </div>
-                        <div className="bg-emerald-50 rounded p-3">
-                          <div className="text-emerald-700 font-bold text-xl">Multi</div>
-                          <div className="text-xs text-gray-500">Node Training</div>
-                        </div>
-                        <div className="bg-emerald-50 rounded p-3">
-                          <div className="text-emerald-700 font-bold text-xl">Pain</div>
-                          <div className="text-xs text-gray-500">LLM Model</div>
-                        </div>
-                        <div className="bg-emerald-50 rounded p-3">
-                          <div className="text-emerald-700 font-bold text-xl">Mouse</div>
-                          <div className="text-xs text-gray-500">Benchmark</div>
-                        </div>
-                      </div>
-                    </div>
-
                     <div className="space-y-4 mb-6">
                       <div>
-                        <h3 className="font-medium text-lg mb-2">Current Projects</h3>
-                        <ul className="list-disc pl-5 space-y-2">
-                          <li><strong>Pain LLM</strong> &mdash; Domain-specific model for pain analysis and assessment</li>
-                          <li><strong>Pain Mouse Benchmark</strong> &mdash; Behavioral evaluation for pain-related models</li>
-                          <li>Contributions to the <strong>China Brain Project</strong></li>
-                          <li>FDCT (Macao Science and Technology Development Fund) grant proposals</li>
-                        </ul>
-                      </div>
-                      <div>
-                        <h3 className="font-medium text-lg mb-2">Institution</h3>
-                        <p>Guangdong Institute of Intelligence Science and Technology (GDIIST)</p>
+                        <h3 className="font-medium text-lg mb-2">Publication</h3>
+                        <p>F. Guo, J. Liu, <strong>Y. Li</strong>, Q. Shi, and M. Xu. &ldquo;MM-NeuroOnco: A Multimodal Benchmark and Instruction Dataset for MRI-Based Brain Tumor Diagnosis.&rdquo; AACL-IJCNLP 2026 (Main Conference). arXiv:2602.22955 <a href="https://github.com/gfnnnb/MM-NeuroOnco" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a></p>
                       </div>
                     </div>
                     <div className="flex flex-wrap gap-2">
-                      <span className="tag bg-emerald-100 text-emerald-800">Pain LLM</span>
-                      <span className="tag">China Brain Project</span>
-                      <span className="tag">Distributed Training</span>
-                      <span className="tag">H100 GPUs</span>
-                      <span className="tag">Behavioral Benchmark</span>
+                      <span className="tag bg-emerald-100 text-emerald-800">MM-NeuroOnco</span>
+                      <span className="tag">Multimodal</span>
+                      <span className="tag">Brain MRI</span>
+                      <span className="tag">Visual Question Answering</span>
                     </div>
                   </div>
                 </div>

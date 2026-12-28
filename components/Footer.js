@@ -49,6 +49,21 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <a href="https://innovation64.github.io/AcademicX/" className="text-gray-300 hover:text-white">
+                  Academic homepage
+                </a>
+              </li>
+              <li>
+                <a href="https://innovation64.github.io/Li_Yang_CV.pdf" className="text-gray-300 hover:text-white">
+                  CV (PDF)
+                </a>
+              </li>
+              <li>
+                <a href="https://innovation64.github.io/" className="text-gray-300 hover:text-white">
+                  Chinese blog
+                </a>
+              </li>
+              <li>
                 <Link href="/research" className="text-gray-300 hover:text-white">
                   Research Areas
                 </Link>
@@ -80,9 +95,6 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Contact</h3>
             <p className="text-gray-300 mb-2">
               Email: innovation64feng@gmail.com
-            </p>
-            <p className="text-gray-300 mb-2">
-              Phone: +86 13269183099 / +852 54614337
             </p>
             <p className="text-gray-300 mb-4">
               The Hong Kong Polytechnic University (PolyU), Hong Kong SAR &middot; Open to remote internships worldwide

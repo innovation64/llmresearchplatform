@@ -41,7 +41,7 @@ export default function PhDJourney() {
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 mb-10 border border-blue-100">
               <h2 className="text-2xl font-semibold mb-4">Overview</h2>
               <p className="text-lg mb-6">
-                I am a PhD student at The Hong Kong Polytechnic University (PolyU), enrolled in a joint doctoral programme co-supervised with GDIIST (Guangdong Institute of Intelligence Science and Technology), working on large language models &mdash; brain-inspired memory architectures, multi-agent systems, and, increasingly, recursive self-improvement: how an agent can convert its own experience into lasting capability. <strong>I am currently looking for a research internship.</strong> With publications at EMNLP and KDD, and prior research at GDIIST, HKMU, Tsinghua NLP Lab, and Zhipu AI, I work across the full LLM stack &mdash; from multi-node distributed training to agent-level system design &mdash; and I am comfortable owning a research problem end to end, from literature to running code to a paper.
+                I am a PhD student at The Hong Kong Polytechnic University (PolyU), enrolled in a joint doctoral programme co-supervised with GDIIST (Guangdong Institute of Intelligence Science and Technology), working on large language models &mdash; brain-inspired memory architectures, multi-agent systems, and, increasingly, recursive self-improvement: how an agent can convert its own experience into lasting capability. <strong>I am currently looking for a research internship.</strong> With publications at EMNLP, ACL Findings, AACL-IJCNLP and KDD, and prior research at GDIIST, HKMU, Tsinghua NLP Lab, and Zhipu AI, I work across the full LLM stack &mdash; from multi-node distributed training to agent-level system design &mdash; and I am comfortable owning a research problem end to end, from literature to running code to a paper.
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="flex">
@@ -95,7 +95,7 @@ export default function PhDJourney() {
                   </div>
                   <div>
                     <h3 className="font-medium text-lg mb-1">Technical Skills</h3>
-                    <p className="text-gray-700">Python, PyTorch, React, Docker, Smolagents, distributed training (H100 GPUs)</p>
+                    <p className="text-gray-700">Python, PyTorch, React, Docker, Smolagents, multi-node distributed training</p>
                   </div>
                 </div>
               </div>
@@ -123,7 +123,7 @@ export default function PhDJourney() {
                   <FiTool size={20} />
                   <h3 className="font-medium text-lg text-gray-900">What I Bring</h3>
                 </div>
-                <p className="text-gray-700">Publications at ACL, EMNLP (&times;2) and KDD, with two AAAI papers under review and an ICLR submission in preparation; benchmark and dataset construction from scratch, multi-node training on 20+ H100 GPUs, agent framework engineering, and full-stack delivery (Python, PyTorch, Docker, React). Also a reviewer for NLP Journal and IEEE IoT Journal.</p>
+                <p className="text-gray-700">Publications at EMNLP (&times;2), AACL-IJCNLP, ACL Findings and KDD; benchmark and dataset construction from scratch, multi-node GPU training, agent framework engineering, and full-stack delivery (Python, PyTorch, Docker, React). Also a reviewer for NLP Journal and IEEE IoT Journal.</p>
               </div>
               <div className="p-5 border rounded-lg border-l-4 border-l-amber-600 bg-white">
                 <div className="flex items-center gap-2 mb-2 text-amber-600">
@@ -157,13 +157,13 @@ export default function PhDJourney() {
                 <div className="absolute left-0 top-1 w-3 h-3 bg-blue-500 rounded-full -translate-x-[7px]"></div>
                 <span className="text-sm font-semibold text-blue-600">Aug 2025 &ndash; 2026</span>
                 <h3 className="font-medium text-lg">Research Assistant &mdash; GDIIST, Zhuhai</h3>
-                <p className="text-gray-600 text-sm mt-1">Brain-inspired memory architectures, Pain LLM with 20+ H100 GPUs, pain mouse behavioral benchmarks, China Brain Project, FDCT grant proposals</p>
+                <p className="text-gray-600 text-sm mt-1">Brain-inspired memory for LLM agents (BMAM, Findings of ACL 2026), situated agents (AURA, EMNLP 2026), and a multimodal brain tumor benchmark (MM-NeuroOnco, AACL-IJCNLP 2026)</p>
               </div>
               <div className="relative pl-8 pb-8">
                 <div className="absolute left-0 top-1 w-3 h-3 bg-blue-400 rounded-full -translate-x-[7px]"></div>
                 <span className="text-sm font-semibold text-blue-600">Aug 2023 &ndash; Aug 2025</span>
                 <h3 className="font-medium text-lg">Research Assistant &mdash; HKMU, Hong Kong</h3>
-                <p className="text-gray-600 text-sm mt-1">CondAmbigQA benchmark (EMNLP 2025), condition reasoning improving LLM accuracy by 18.9%, GRF/NSFC grant proposals, journal reviewer</p>
+                <p className="text-gray-600 text-sm mt-1">CondAmbigQA benchmark (EMNLP 2025), condition reasoning improving answer accuracy by 11.75%, with a further 7.15% when the conditions are given explicitly; journal reviewer</p>
               </div>
               <div className="relative pl-8 pb-8">
                 <div className="absolute left-0 top-1 w-3 h-3 bg-blue-300 rounded-full -translate-x-[7px]"></div>
@@ -211,7 +211,7 @@ export default function PhDJourney() {
               </div>
               <div className="border-l-4 border-emerald-600 pl-4">
                 <h3 className="font-medium text-lg mb-2">Domain-Specific LLMs for Healthcare</h3>
-                <p className="text-gray-700">Extending Pain LLM research to broader healthcare applications, leveraging experience with distributed training on large GPU clusters and behavioral benchmarking.</p>
+                <p className="text-gray-700">Building on MM-NeuroOnco: medical models that read several kinds of input and explain their reasoning in terms clinicians can check.</p>
               </div>
               <div className="border-l-4 border-primary pl-4">
                 <h3 className="font-medium text-lg mb-2">RAG Architecture for Specialized Domains</h3>
@@ -221,31 +221,26 @@ export default function PhDJourney() {
 
             <h2 className="text-2xl font-semibold mb-6">Publications</h2>
             <p className="text-gray-600 mb-6">
-              Five accepted papers across ACL, EMNLP (&times;2), KDD, and a journal venue, with two AAAI submissions currently under review and an ICLR submission in preparation.
+              Six accepted papers across EMNLP (&times;2), AACL-IJCNLP, ACL Findings, KDD, and a journal.
             </p>
             <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
               <div className="p-5 rounded-lg border border-green-200 bg-green-50">
                 <div className="text-xs font-semibold text-green-700 uppercase tracking-wide mb-3">Accepted / Published</div>
                 <ul className="space-y-1.5 text-sm text-gray-700">
                   <li><strong>2&times;</strong> EMNLP (Main)</li>
+                  <li><strong>1&times;</strong> AACL-IJCNLP (Main)</li>
                   <li><strong>1&times;</strong> ACL (Findings)</li>
                   <li><strong>1&times;</strong> KDD</li>
                   <li><strong>1&times;</strong> Journal (JTCMS)</li>
                 </ul>
               </div>
               <div className="p-5 rounded-lg border border-amber-200 bg-amber-50">
-                <div className="text-xs font-semibold text-amber-700 uppercase tracking-wide mb-3">Under Review</div>
-                <ul className="space-y-1.5 text-sm text-gray-700">
-                  <li><strong>2&times;</strong> AAAI submissions</li>
-                  <li className="text-gray-500 text-xs pt-1">On LLM memory and agent self-evolution &mdash; titles withheld until decisions are out</li>
-                </ul>
+                <div className="text-sm font-semibold text-amber-800 mb-3">Writing</div>
+                <p className="text-sm text-gray-700"><a href="https://innovation64.github.io/temporal-intelligence/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Temporal Intelligence (时间智能)</a>: a long essay arguing that memory, reasoning and action are one problem, how a system organises and controls its own experience over time. In Chinese and English.</p>
               </div>
               <div className="p-5 rounded-lg border border-blue-200 bg-blue-50">
-                <div className="text-xs font-semibold text-blue-700 uppercase tracking-wide mb-3">In Preparation</div>
-                <ul className="space-y-1.5 text-sm text-gray-700">
-                  <li><strong>1&times;</strong> ICLR submission</li>
-                  <li className="text-gray-500 text-xs pt-1">Currently in preparation</li>
-                </ul>
+                <div className="text-sm font-semibold text-blue-800 mb-3">Community</div>
+                <p className="text-sm text-gray-700"><a href="https://apocalypse-agi-dao.github.io" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Fireseed (火种计划)</a>: an open community documenting how to rebuild today&apos;s AI from hardware people already own.</p>
               </div>
             </div>
             <div className="space-y-6 mb-10">
@@ -259,6 +254,20 @@ export default function PhDJourney() {
                 <p className="text-gray-600 text-sm mb-2">Adds an inference layer between scene perception and tool execution: an IntentFrame assesses the unstated needs behind a situated query, and a gap score decides how much probing each query deserves &mdash; broader implicit-need coverage than ReAct-style probing, with 82% fewer probes on factual lookups.</p>
                 <div className="flex gap-4">
                   <a href="https://arxiv.org/abs/2606.05557" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">arXiv</a>
+                  <a href="https://github.com/innovation64/AURA" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a>
+                </div>
+              </div>
+
+              <div className="p-5 border rounded-lg border-l-4 border-l-emerald-600">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="tag bg-emerald-100 text-emerald-800">AACL-IJCNLP 2026</span>
+                  <span className="text-xs text-gray-500">Main Conference</span>
+                </div>
+                <h3 className="font-medium text-lg">MM-NeuroOnco: A Multimodal Benchmark and Instruction Dataset for MRI-Based Brain Tumor Diagnosis</h3>
+                <p className="text-gray-600 mb-2">F. Guo, J. Liu, <strong>Y. Li</strong>, Q. Shi, and M. Xu. arXiv:2602.22955</p>
+                <div className="flex gap-4">
+                  <a href="https://arxiv.org/abs/2602.22955" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">arXiv</a>
+                  <a href="https://github.com/gfnnnb/MM-NeuroOnco" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a>
                 </div>
               </div>
 
@@ -271,6 +280,7 @@ export default function PhDJourney() {
                 <p className="text-gray-600 mb-2"><strong>Y. Li</strong>, J. Liu, Y. Wang, Y. Wu, and M. Xu. Findings of ACL 2026. arXiv:2601.20465</p>
                 <div className="flex gap-4">
                   <a href="https://arxiv.org/abs/2601.20465" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">arXiv</a>
+                  <a href="https://github.com/innovation64/BMAM" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a>
                 </div>
               </div>
 
@@ -282,9 +292,9 @@ export default function PhDJourney() {
                 <h3 className="font-medium text-lg">CondAmbigQA: A Benchmark and Dataset for Conditional Ambiguous Question Answering</h3>
                 <p className="text-gray-600 mb-2">Z. Li*, <strong>Y. Li*</strong>, H. Xie, and S. J. Qin. pp. 2269&ndash;2288. *Equal contribution</p>
                 <div className="flex gap-4">
-                  <a href="#" className="text-primary hover:underline">Paper</a>
-                  <a href="#" className="text-primary hover:underline">Code</a>
-                  <a href="#" className="text-primary hover:underline">Dataset</a>
+                  <a href="https://aclanthology.org/2025.emnlp-main.115/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Paper</a>
+                  <a href="https://github.com/innovation64/CondAmbigQA" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a>
+                  <a href="https://huggingface.co/datasets/Apocalypse-AGI-DAO/CondAmbigQA-2K" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Dataset</a>
                 </div>
               </div>
 
@@ -295,8 +305,8 @@ export default function PhDJourney() {
                 <h3 className="font-medium text-lg">CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Benchmarking on HumanEval-X</h3>
                 <p className="text-gray-600 mb-2">Q. Zheng, X. Xia, X. Zou, ..., <strong>Y. Li</strong>, ..., and J. Tang</p>
                 <div className="flex gap-4">
-                  <a href="#" className="text-primary hover:underline">Paper</a>
-                  <a href="#" className="text-primary hover:underline">Code</a>
+                  <a href="https://doi.org/10.1145/3580305.3599790" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Paper</a>
+                  <a href="https://github.com/zai-org/CodeGeeX" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Code</a>
                 </div>
               </div>
 
@@ -307,7 +317,7 @@ export default function PhDJourney() {
                 <h3 className="font-medium text-lg">Machine Learning Models for Stroke Detection by Observing Eye-Movement Features Under Five-Color Visual Stimuli in Traditional Chinese Medicine</h3>
                 <p className="text-gray-600 mb-2">Q. Lu, J. Deng, Y. Yu, <strong>Y. Li</strong>, et al. Journal of Traditional Chinese Medical Sciences, 10(3), pp. 321&ndash;330</p>
                 <div className="flex gap-4">
-                  <a href="#" className="text-primary hover:underline">Paper</a>
+                  <a href="https://doi.org/10.1016/j.jtcms.2023.06.003" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Paper</a>
                 </div>
               </div>
             </div>
@@ -336,11 +346,10 @@ export default function PhDJourney() {
             <h2 className="text-2xl font-semibold mb-6">Contact for Internships &amp; Collaboration</h2>
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 border border-blue-100">
               <p className="mb-4">
-                If your team is hiring research interns &mdash; on-site or fully remote, anywhere from Hong Kong to the US &mdash; or if you simply work on LLM memory, multi-agent systems, self-improving agents, or domain-specific models, I&apos;d be glad to hear from you. A CV and a longer research statement are available on request.
+                If your team is hiring research interns &mdash; on-site or fully remote, anywhere from Hong Kong to the US &mdash; or if you simply work on LLM memory, multi-agent systems, self-improving agents, or domain-specific models, I&apos;d be glad to hear from you. A longer research statement is available on request.
               </p>
               <div className="space-y-2 mb-6">
                 <p><strong>Email:</strong> innovation64feng@gmail.com</p>
-                <p><strong>Phone:</strong> +86 13269183099 / +852 54614337</p>
                 <p><strong>Current Institution:</strong> The Hong Kong Polytechnic University (PolyU), Hong Kong SAR &mdash; joint doctoral programme with GDIIST</p>
                 <p><strong>Open To:</strong> Research internships worldwide, remote-friendly (US time-zone overlap available)</p>
               </div>
